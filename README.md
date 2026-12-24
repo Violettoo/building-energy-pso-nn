@@ -18,3 +18,16 @@ This project predicts residential building Heating Load ($Y_1$) and Cooling Load
 ```bash
 pip install -r requirements.txt
 python building_energy_pso_nn.py
+
+## Results & Plots
+
+### 1. PSO Convergence Curve
+![PSO Convergence Curve](Pso_Convergence_Curve.png)
+
+### 2. Predicted vs. Actual Thermal Loads
+| Heating Load ($Y_1$) | Cooling Load ($Y_2$) |
+| :---: | :---: |
+| ![Heating Load Y1](Heating_Load_Y1.png) | ![Cooling Load Y2](Cooling_Load_Y2.png) |
+
+### 3. Test Set Error Comparison
+![Test Set Error Comparison](Test_Set_Error_Comparison.png)

@@ -18,6 +18,7 @@ This project predicts residential building Heating Load ($Y_1$) and Cooling Load
 ```bash
 pip install -r requirements.txt
 python building_energy_pso_nn.py
+```
 
 ## Results & Plots
 
